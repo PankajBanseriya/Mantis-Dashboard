@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    // "moduleResolution": "Node",
+    "allowSyntheticDefaultImports": true
+  },
+  "include": [
+    "./vite.config.mjs",
+    "./src/**/*",
+    "./index.d.ts",
+    "./package.json"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
